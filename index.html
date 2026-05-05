@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QFC Automation Command Center</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="top">
+      <p class="eyebrow">Projeto Automação / n8n</p>
+      <h1>Automation Command Center</h1>
+      <p>Transforme uma lista de tarefas, vencimentos ou compras em alertas priorizados e exporte um blueprint compatível com n8n.</p>
+    </header>
+
+    <section class="grid">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Entrada CSV</h2>
+          <button id="sampleBtn">Exemplo</button>
+        </div>
+        <textarea id="csvInput" rows="16" spellcheck="false" placeholder="titulo,responsavel,vencimento,valor,status"></textarea>
+        <div class="actions">
+          <button id="processBtn">Processar</button>
+          <button id="downloadReportBtn">Baixar relatório</button>
+          <button id="downloadFlowBtn">Exportar n8n JSON</button>
+        </div>
+      </div>
+
+      <div class="panel dashboard">
+        <div class="cards">
+          <article><span>Total</span><strong id="total">0</strong></article>
+          <article><span>Urgentes</span><strong id="urgent">0</strong></article>
+          <article><span>Valor aberto</span><strong id="openValue">R$ 0,00</strong></article>
+        </div>
+        <h2>Fila priorizada</h2>
+        <div id="taskList" class="task-list"></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
